@@ -1,7 +1,7 @@
 ﻿[project]
 name = "openssl"
 type = "static"
-version = "3.6.5"
+version = "4.1.1"
 language = "C11"
 precompiled = true
 [link]

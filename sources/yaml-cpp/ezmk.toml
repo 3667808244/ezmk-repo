@@ -1,13 +1,13 @@
 [project]
 name = "yaml-cpp"
 type = "static"
-version = "0.8.0"
+version = "0.9.0"
 language = "C++17"
 
 [compile]
 include_dirs = ["include", "src"]
 src_dirs = ["src"]
-flags = ["-DYAML_CPP_STATIC_DEFINE", "-include", "cstdint", "-include", "cinttypes"]
+flags = ["-DYAML_CPP_STATIC_DEFINE"]
 
 [link]
 system_target = []

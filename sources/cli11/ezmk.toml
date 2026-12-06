@@ -1,7 +1,7 @@
 [project]
 name = "cli11"
 type = "static"
-version = "2.5.0"
+version = "2.7.2"
 language = "C++17"
 header_only = true
 

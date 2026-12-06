@@ -1,7 +1,7 @@
 [project]
 name = "fmt"
 type = "static"
-version = "12.2.0"
+version = "12.2.1"
 language = "C++17"
 
 [compile]

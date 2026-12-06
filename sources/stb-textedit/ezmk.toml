@@ -1,7 +1,7 @@
 ﻿[project]
 name = "stb-textedit"
 type = "static"
-version = "1.14.0"
+version = "1.16.0"
 language = "C99"
 header_only = true
 

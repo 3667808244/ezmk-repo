@@ -1,7 +1,7 @@
 ﻿[project]
 name = "tomlplusplus"
 type = "static"
-version = "3.4.0"
+version = "3.5.1"
 language = "C++17"
 header_only = true
 

@@ -2,7 +2,7 @@
 
 TLS/SSL cryptographic library
 
-- **Version**: 3.6.5
+- **Version**: 4.1.1
 - **Type**: precompiled
 - **Source**: https://github.com/openssl/openssl
 

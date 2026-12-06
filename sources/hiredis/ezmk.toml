@@ -1,7 +1,7 @@
 ﻿[project]
 name = "hiredis"
 type = "static"
-version = "1.4.1"
+version = "1.5.1"
 language = "C11"
 
 [compile]
