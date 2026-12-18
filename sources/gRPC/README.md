@@ -1,11 +1,11 @@
 ﻿# gRPC
 
-High-performance RPC framework (minimal build, no abseil)
+High-performance RPC framework (precompiled, linux-x64)
 
-- **Version**: 1.84.0
+- **Version**: 1.86.0
 - **Type**: precompiled
 - **Source**: https://github.com/grpc/grpc
-- **Dependencies**: protobuf, openssl
+- **Dependencies**: protobuf, openssl, zlib
 
 ## Usage
 
